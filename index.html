@@ -54,7 +54,7 @@ article{padding:21px;min-width:0}article p{line-height:2}article small{font-size
 .duties b{font-size:15px;direction:ltr}
 html[lang=en] .scope{line-height:1.75}
 @media(max-width:750px){.duties{grid-template-columns:1fr;gap:16px}.duties h3{font-size:18px}.scope{margin-bottom:20px}}
-</style>
+.assessment{grid-column:1/-1}.assessment p{max-width:920px}</style>
 <body id="top"><header><nav><a class="lang" href="?lang=en" lang="en" hreflang="en">English</a><a href="#skills">تخصص‌ها</a><a href="#role">مسئولیت‌ها</a><a href="#contact">ارتباط با من</a></nav><a class="logo" dir="ltr" href="#top"><i>&gt;_</i> hadi.sh</a></header>
 <main><section class="hero"><div><div class="intro">کارشناس سیستم و شبکه</div><h1>هادی <span>نوشیان</span></h1>
 <p>در تیم زیرساخت تارا، سرورها، سیستم‌های کاربران و شبکهٔ شعب را مدیریت می‌کنم. وقتی همکارم به یک پوشهٔ اشتراکی دسترسی ندارد، از اتصال دستگاه به شبکه تا مجوزهای فایل روی سرور را بررسی می‌کنم.</p>
@@ -101,6 +101,9 @@ html[lang=en] .scope{line-height:1.75}
 <div><h3><b aria-hidden="true">۰۴</b>امنیت و بازبینی دسترسی‌ها</h3><p>در آزمون‌های امنیتی دوره‌ای، سطح دسترسی کاربران را آزمایش می‌کنم و رویدادهای ورود، به‌روزرسانی‌های امنیتی و اعتبار گواهی‌ها را بررسی می‌کنم. اگر سطح دسترسی با وظایف فرد هم‌خوانی نداشته باشد، مجوزهای مستقیم و گروهی را بازبینی می‌کنم.</p></div>
 <div><h3><b aria-hidden="true">۰۵</b>نگهداری شبکه و مسیریابی</h3><p>در شبکهٔ محلی، آدرس‌های IP، تنظیمات روتر و مسیر ارتباط بین بخش‌ها را مدیریت می‌کنم. اگر چند نفر هم‌زمان دسترسی به یک سرور را از دست بدهند، مسیر مشترک آن‌ها را تا سرور بررسی می‌کنم.</p></div>
 <div><h3><b aria-hidden="true">۰۶</b>اسکریپت‌نویسی و گزارش‌گیری</h3><p>برای کارهای تکراری در ترمینال، مثل جمع‌آوری اطلاعات سرورها، اسکریپت‌های کوتاه Bash می‌نویسم. با JavaScript برای ساخت ابزارهای سادهٔ تحت وب و با SQL برای جست‌وجو و گزارش‌گیری از داده‌های PostgreSQL آشنا هستم.</p></div>
+<div><h3><b aria-hidden="true">۰۷</b>مدیریت گواهی‌های SSL/TLS</h3><p>گواهی‌های SSL/TLS را روی وب‌سرورها نصب می‌کنم و زمان تمدیدشان را پیگیری می‌کنم. بعد از هر تمدید، اتصال HTTPS را از سمت کاربر آزمایش می‌کنم تا مطمئن شوم سرور گواهی جدید و زنجیرهٔ معتبر را برای نام دامنهٔ درست ارائه می‌دهد.</p></div>
+<div><h3><b aria-hidden="true">۰۸</b>نگهداری زیرساخت وب‌سایت</h3><p>وب‌سرورها و پراکسی معکوس را با Nginx و Apache پیکربندی و نگهداری می‌کنم. برای پیدا کردن علت کندی یا قطعی سایت، پاسخ DNS، زمان پاسخ‌گویی سرور و گزارش خطاها را بررسی می‌کنم و مسیر درخواست را تا سرویس پشت پراکسی دنبال می‌کنم.</p></div>
+<div class="assessment"><h3><b aria-hidden="true">۰۹</b>ارزیابی امنیتی و تست نفوذ سامانه‌ها</h3><p>برای ارزیابی امنیت سامانه‌ها، محدودهٔ تست نفوذ (Pentest) را با تیم فنی مشخص می‌کنم. یافته‌ها را بر اساس شدت آسیب‌پذیری و تأثیر آن بر سرویس اولویت‌بندی می‌کنم، راهکارهای اصلاحی را در گزارش می‌آورم و نتیجهٔ آزمون مجدد را پیگیری می‌کنم.</p></div>
 </div></section></main>
 <footer id="contact"><strong>برای همکاری یا گفت‌وگوی فنی به من ایمیل بزنید.</strong><a dir="ltr" href="mailto:hadinoshian@gmail.com">hadinoshian@gmail.com ↗</a><a href="#top">بازگشت به بالا ↑</a></footer>
 <script>
@@ -152,7 +155,16 @@ if(new URLSearchParams(location.search).get('lang')==='en'){
  "اسکریپت‌نویسی و گزارش‌گیری": "Scripting & reporting",
  "برای کارهای تکراری در ترمینال، مثل جمع‌آوری اطلاعات سرورها، اسکریپت‌های کوتاه Bash می‌نویسم. با JavaScript برای ساخت ابزارهای سادهٔ تحت وب و با SQL برای جست‌وجو و گزارش‌گیری از داده‌های PostgreSQL آشنا هستم.": "I write short Bash scripts for repetitive terminal tasks such as collecting server inventory. I’m familiar with JavaScript for small web tools and SQL for querying and reporting on data in PostgreSQL.",
  "برای همکاری یا گفت‌وگوی فنی به من ایمیل بزنید.": "Email me to discuss a project or a technical question.",
- "بازگشت به بالا ↑": "Back to top ↑"
+ "بازگشت به بالا ↑": "Back to top ↑",
+ "۰۷": "07",
+ "مدیریت گواهی‌های SSL/TLS": "SSL/TLS certificate management",
+ "گواهی‌های SSL/TLS را روی وب‌سرورها نصب می‌کنم و زمان تمدیدشان را پیگیری می‌کنم. بعد از هر تمدید، اتصال HTTPS را از سمت کاربر آزمایش می‌کنم تا مطمئن شوم سرور گواهی جدید و زنجیرهٔ معتبر را برای نام دامنهٔ درست ارائه می‌دهد.": "I install SSL/TLS certificates on web servers and track renewal dates. After each renewal, I test HTTPS from the client side to confirm the server presents the new certificate for the correct hostname with a valid chain of trust.",
+ "۰۸": "08",
+ "نگهداری زیرساخت وب‌سایت": "Website infrastructure maintenance",
+ "وب‌سرورها و پراکسی معکوس را با Nginx و Apache پیکربندی و نگهداری می‌کنم. برای پیدا کردن علت کندی یا قطعی سایت، پاسخ DNS، زمان پاسخ‌گویی سرور و گزارش خطاها را بررسی می‌کنم و مسیر درخواست را تا سرویس پشت پراکسی دنبال می‌کنم.": "I configure and maintain web servers and reverse proxies using Nginx and Apache. When a site slows down or goes offline, I check DNS responses, server response times and error logs, then trace requests through the proxy to the application.",
+ "۰۹": "09",
+ "ارزیابی امنیتی و تست نفوذ سامانه‌ها": "Security assessments & penetration testing",
+ "برای ارزیابی امنیت سامانه‌ها، محدودهٔ تست نفوذ (Pentest) را با تیم فنی مشخص می‌کنم. یافته‌ها را بر اساس شدت آسیب‌پذیری و تأثیر آن بر سرویس اولویت‌بندی می‌کنم، راهکارهای اصلاحی را در گزارش می‌آورم و نتیجهٔ آزمون مجدد را پیگیری می‌کنم.": "I work with technical teams to define the scope of penetration tests. I prioritize findings by severity and impact on the service, document recommended fixes and follow up on retest results."
 };
  const root=document.documentElement;
  root.lang='en';root.dir='ltr';
